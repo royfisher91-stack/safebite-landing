@@ -1,47 +1,90 @@
+import "./App.css";
+
 export default function App() {
   return (
-    <div style={{
-      fontFamily: "system-ui",
-      background: "#EEF8F5",
-      minHeight: "100vh",
-      padding: "40px"
-    }}>
-      
-      <div style={{ maxWidth: 900, margin: "0 auto" }}>
-        
-        <h1 style={{ fontSize: 48, color: "#3E8F7D" }}>
-          SafeBite
-        </h1>
+    <main className="page">
+      <nav className="nav">
+        <div className="brand">
+          <div className="logo">SB</div>
+          <span>SafeBite</span>
+        </div>
+        <a href="mailto:hello@safebiteapp.co.uk">Contact</a>
+      </nav>
 
-        <p style={{ fontSize: 20 }}>
-          Scan food. Know what’s safe.
-        </p>
+      <section className="hero">
+        <div className="heroText">
+          <p className="badge">Launching soon</p>
 
-        <ul style={{ marginTop: 20, fontSize: 18 }}>
-          <li>✔ Check allergens instantly</li>
-          <li>✔ Understand ingredients clearly</li>
-          <li>✔ Find safer alternatives</li>
-        </ul>
+          <h1>Scan food. Know what’s safe.</h1>
 
-        <div style={{ marginTop: 30 }}>
-          <button style={{
-            padding: "14px 28px",
-            background: "#5FAF9D",
-            border: "none",
-            borderRadius: 12,
-            color: "white",
-            fontSize: 16,
-            cursor: "pointer"
-          }}>
-            Coming Soon
-          </button>
+          <p className="subtitle">
+            SafeBite helps families check ingredients, allergens, safer
+            alternatives and supermarket prices before buying.
+          </p>
+
+          <div className="actions">
+            <a className="primary" href="mailto:hello@safebiteapp.co.uk">
+              Join early access
+            </a>
+            <a className="secondary" href="#features">
+              See features
+            </a>
+          </div>
+
+          <p className="note">
+            Built for food safety, allergy awareness and smarter shopping.
+          </p>
         </div>
 
-        <p style={{ marginTop: 20 }}>
-          Contact: hello@safebiteapp.co.uk
-        </p>
+        <div className="phoneMockup">
+          <div className="phoneTop"></div>
+          <div className="scanCard">
+            <span>Product result</span>
+            <h2>Safe</h2>
+            <p>No flagged allergens found from available data.</p>
+          </div>
+          <div className="miniGrid">
+            <div>
+              <strong>£1.25</strong>
+              <span>Best price</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>Alternatives</span>
+            </div>
+          </div>
+        </div>
+      </section>
 
-      </div>
-    </div>
+      <section id="features" className="features">
+        <div className="feature">
+          <h3>Barcode checks</h3>
+          <p>Scan or search products and get clear Safe, Caution or Avoid results.</p>
+        </div>
+
+        <div className="feature">
+          <h3>Ingredient reasoning</h3>
+          <p>See simple explanations for ingredients, allergens and warning flags.</p>
+        </div>
+
+        <div className="feature">
+          <h3>Price comparison</h3>
+          <p>Compare supermarket offers and find safer or cheaper alternatives.</p>
+        </div>
+      </section>
+
+      <section className="disclaimer">
+        <h2>Important safety note</h2>
+        <p>
+          SafeBite is not medical advice. Always check product packaging,
+          allergen labels and professional guidance where needed.
+        </p>
+      </section>
+
+      <footer>
+        <span>© 2026 SafeBite</span>
+        <a href="mailto:hello@safebiteapp.co.uk">hello@safebiteapp.co.uk</a>
+      </footer>
+    </main>
   );
 }
